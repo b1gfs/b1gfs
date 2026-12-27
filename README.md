@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="b1gfs, software engineer, systems and infrastructure" src="assets/banner-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img alt="b1gfs, software engineer, systems and infrastructure" src="assets/header-light.svg" width="100%">
 </picture>
 
 Software engineer focused on systems programming in Rust and C++. I work on the layers underneath the
