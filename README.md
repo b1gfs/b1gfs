@@ -1,60 +1,62 @@
-# b1gfs
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img alt="b1gfs, systems and multiplayer engineering" src="assets/banner-light.svg" width="100%">
+</picture>
 
-Systems and multiplayer developer. Most of my work sits between native code and the network:
-game servers, the runtimes that script them, and the tools and infrastructure around them.
+I build the parts of games and their servers that players never see: the native code underneath, the network
+between them, the runtimes that script them, and the tooling that ships and runs it all. Most of it is Rust and
+C++, with Lua on top.
 
-<p>
-<img alt="Rust" src="https://img.shields.io/badge/Rust-1f2328?style=flat-square&logo=rust&logoColor=white">
-<img alt="C++" src="https://img.shields.io/badge/C%2B%2B-1f2328?style=flat-square&logo=cplusplus&logoColor=white">
-<img alt="Lua" src="https://img.shields.io/badge/Lua-1f2328?style=flat-square&logo=lua&logoColor=white">
-<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-1f2328?style=flat-square&logo=typescript&logoColor=white">
-<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-1f2328?style=flat-square&logo=javascript&logoColor=white">
-<img alt="Python" src="https://img.shields.io/badge/Python-1f2328?style=flat-square&logo=python&logoColor=white">
-<img alt="HTML" src="https://img.shields.io/badge/HTML-1f2328?style=flat-square&logo=html5&logoColor=white">
-<img alt="CSS" src="https://img.shields.io/badge/CSS-1f2328?style=flat-square&logo=css&logoColor=white">
-</p>
-<p>
-<img alt="Direct3D 12" src="https://img.shields.io/badge/Direct3D%2012-1f2328?style=flat-square">
-<img alt="Tauri" src="https://img.shields.io/badge/Tauri-1f2328?style=flat-square&logo=tauri&logoColor=white">
-<img alt="SQLite" src="https://img.shields.io/badge/SQLite-1f2328?style=flat-square&logo=sqlite&logoColor=white">
-<img alt="Playwright" src="https://img.shields.io/badge/Playwright-1f2328?style=flat-square">
-<img alt="Linux" src="https://img.shields.io/badge/Linux-1f2328?style=flat-square&logo=linux&logoColor=white">
-<img alt="Discord API" src="https://img.shields.io/badge/Discord%20API-1f2328?style=flat-square&logo=discord&logoColor=white">
-<img alt="Git" src="https://img.shields.io/badge/Git-1f2328?style=flat-square&logo=git&logoColor=white">
-</p>
+## What I work on
 
-### Graphics and low level
-- Direct3D 12, and translating between graphics APIs
-- x64 hooking and patching, DLL loaders, binary analysis
-- Crash dump analysis and frame-time profiling
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>Graphics and low level</h4>
+      Direct3D 12 and translating between graphics APIs. x64 hooking and patching, DLL loaders, binary analysis,
+      crash dumps and frame-time profiling.
+    </td>
+    <td width="50%" valign="top">
+      <h4>Multiplayer and networking</h4>
+      UDP protocols with versioned handshakes, state sync and interpolation, authoritative dedicated servers,
+      culling, separate worlds on one server, and headless bots to test it under load.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <h4>Scripting runtimes</h4>
+      Lua and Luau embedded in Rust: plugin and mod systems with manifests, events, exports and permissions,
+      and in-game UI written in HTML.
+    </td>
+    <td valign="top">
+      <h4>Desktop apps</h4>
+      Launchers in Rust and TypeScript on Tauri, auto-updaters with signed releases, installers and packaging.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <h4>Web and infrastructure</h4>
+      Serverless functions, static sites, object storage and tunnels. Public server lists, admin panels with
+      their own auth, Linux servers and deploys.
+    </td>
+    <td valign="top">
+      <h4>Integrations and data</h4>
+      Discord bots, OAuth2 account linking, role-based access, webhooks and rate limits. SQLite, save systems
+      and key-value stores.
+    </td>
+  </tr>
+</table>
 
-### Multiplayer and networking
-- UDP protocols with versioned feature handshakes
-- State sync and interpolation, authoritative dedicated servers
-- Culling and separate worlds on one server
-- Headless bots for load and sync testing
+## Stack
 
-### Scripting runtimes
-- Embedding Lua and Luau in Rust
-- Plugin and mod systems: manifests, events, exports, permissions
-- In-game UI in HTML
+<img alt="Rust, C++, Lua, TypeScript, JavaScript, Python, HTML, CSS, Tauri, SQLite, Linux, Discord, Git, GitHub Actions, PowerShell, VS Code" src="https://skillicons.dev/icons?i=rust,cpp,lua,ts,js,py,html,css,tauri,sqlite,linux,discord,git,githubactions,powershell,vscode&perline=8">
 
-### Desktop apps
-- Launchers in Rust and TypeScript (Tauri)
-- Auto-updaters with signed releases, installers and packaging
+## How I work
 
-### Web and infrastructure
-- Serverless functions, static sites, object storage, tunnels
-- Public server lists and admin web panels with their own auth
-- Linux servers and deploys
+- Tests first where it counts: end-to-end runs against real services and stand-ins, bots instead of guesses.
+- Small, reviewable pull requests that say what was tested and what was not.
+- Old clients keep working: features behind handshakes, settings with sane defaults.
 
-### Integrations and data
-- Discord bots, OAuth2 account linking, role-based access, webhooks, rate limits
-- SQLite, save systems, key-value stores
+## Now
 
-### Testing and design
-- End-to-end tests with Playwright and stand-in services
-- Responsive web design and branding
-
-### Now
 Contributing fixes to open-source multiplayer projects.
